@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "amazon-bid-placement-review",
+    "title": "Amazon bid and placement review",
+    "summary": "Review bids, top-of-search and product page multipliers, budgets and bidding strategy for one campaign or keyword group. Five signals before any move.",
+    "requires_mcp": [
+      "retail-media"
+    ]
+  },
+  {
+    "slug": "amazon-product-research",
+    "title": "Amazon product research (go / no-go)",
+    "summary": "Go/no-go on a new Amazon product: gates, demand, competition, break-even ACoS and target landed cost, review mining, and a sourcing-ready spec.",
+    "requires_mcp": []
+  },
+  {
+    "slug": "amazon-search-term-review",
+    "title": "Amazon search term review",
+    "summary": "Weekly Sponsored Products search term review: harvest winners to exact, negate waste, using break-even ACoS, keyword groups and organic rank.",
+    "requires_mcp": [
+      "retail-media"
+    ]
+  },
+  {
+    "slug": "cold-email",
+    "title": "Cold email playbook",
+    "summary": "B2B cold email end to end: ICP and tiers, verified lists, domains and warmup, SPF/DKIM/DMARC, copy, sequences, A/B tests, compliance by region.",
+    "requires_mcp": []
+  },
+  {
+    "slug": "invoicing-bookkeeping",
+    "title": "Invoicing and bookkeeping discipline",
+    "summary": "Correct invoice drafts, AR aging and dunning, recurring billing checks, transaction categorization, payout tie-outs and a 5-day month-end close.",
+    "requires_mcp": []
+  },
+  {
+    "slug": "linkedin-lead-magnets",
+    "title": "LinkedIn lead magnets",
+    "summary": "Turn your know-how into a LinkedIn lead magnet, pick a delivery mode that keeps reach, deliver by DM and convert requesters to calls or trials.",
+    "requires_mcp": []
+  },
+  {
+    "slug": "linkedin-outreach",
+    "title": "LinkedIn outreach (SDR)",
+    "summary": "LinkedIn prospecting for any B2B offer: profile, ICP tiers, safe invite caps, notes, first DMs, follow-ups, comments and weekly KPIs.",
+    "requires_mcp": []
+  },
+  {
+    "slug": "meeting-notes",
+    "title": "Meeting notes to client pages",
+    "summary": "Turn recordings, transcripts or recap emails into dated notes on the right client page: decisions, action items with owners and due dates, no duplicates.",
+    "requires_mcp": []
+  },
+  {
+    "slug": "newsletter",
+    "title": "Email newsletter playbook",
+    "summary": "Plan, write and grow an email newsletter on any ESP: editions, subject lines, welcome sequence, deliverability and compliance.",
+    "requires_mcp": []
+  },
+  {
+    "slug": "reply-management",
+    "title": "Outbound reply management",
+    "summary": "Triage cold email and LinkedIn replies: classify, handle objections, draft answers, set dated follow-ups, revive quiet threads, suppress opt-outs.",
+    "requires_mcp": [
+      "gmail"
+    ]
+  },
+  {
+    "slug": "report-builder",
+    "title": "Report builder: chat + shareable HTML",
+    "summary": "Turn any table of data into a chat markdown report plus one offline HTML file with KPI cards, sortable tables and SVG charts. No installs needed.",
+    "requires_mcp": []
+  },
+  {
+    "slug": "social-media-content",
+    "title": "Social media content playbook",
+    "summary": "Plan, draft and measure organic social: pillars, calendar, hooks, formats and cadence for LinkedIn, X, YouTube, Instagram and TikTok.",
+    "requires_mcp": []
+  },
+  {
+    "slug": "target-serp-check",
+    "title": "Target.com search results check",
+    "summary": "Clean-browser Target.com SERP snapshot: organic vs sponsored slots, share of shelf, badges and competitors, with a week-over-week diff.",
+    "requires_mcp": []
+  },
+  {
+    "slug": "video-shorts",
+    "title": "Video shorts maker",
+    "summary": "Script, voice, animate, caption and render original vertical shorts for TikTok, Reels and YouTube Shorts with Remotion or ffmpeg.",
+    "requires_mcp": []
+  }
+]
