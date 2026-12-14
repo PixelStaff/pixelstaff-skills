@@ -19,13 +19,15 @@ git clone https://github.com/adscrafted/pixelstaff-skills
 cp -r pixelstaff-skills/skills/* ~/.claude/skills/
 ```
 
-Skills that need live data use a hosted PixelStaff MCP. Add it once, then sign in on first use:
+Some skills can also use a hosted PixelStaff connector (MCP) for live data. Connectors are **coming soon or in
+testing**, and Amazon Ads cannot be connected yet. Check a connector's status on
+[pixelstaff.ai](https://pixelstaff.ai) before you rely on it. A connector that is in testing is added like this:
 
 ```sh
 claude mcp add --transport http pixelstaff-<mcp> https://mcp.pixelstaff.ai/<mcp>/mcp
 ```
 
-Every change a hosted MCP makes is previewed first and needs your yes.
+A hosted connector previews a change before it makes it. Ask your agent to check with you before it confirms.
 
 ## Skills
 
@@ -46,8 +48,8 @@ Every change a hosted MCP makes is previewed first and needs your yes.
 | [Target.com search results check](skills/target-serp-check/SKILL.md) | Clean-browser Target.com SERP snapshot: organic vs sponsored slots, share of shelf, badges and competitors, with a week-over-week diff. | - |
 | [Video shorts maker](skills/video-shorts/SKILL.md) | Script, voice, animate, caption and render original vertical shorts for TikTok, Reels and YouTube Shorts with Remotion or ffmpeg. | - |
 
-Paid skills, full agent teams (Amazon, retail media, social, SEO, sales, finance and more) and the hosted MCPs
-are at [pixelstaff.ai](https://pixelstaff.ai).
+Skills and full agent teams (Amazon, retail media, social, SEO, sales, finance and more) are free. Only the hosted
+connectors have paid plans, and those are not on sale yet. See [pixelstaff.ai](https://pixelstaff.ai).
 
 ## License
 
