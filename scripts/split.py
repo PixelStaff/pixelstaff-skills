@@ -9,19 +9,30 @@ import json, os, shutil, subprocess, sys, tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORG = "PixelStaff"
 SITE = "https://pixelstaff.ai"
+# Connectors with no setup yet: coming_soon in PixelStaff catalog/connectors.json.
+COMING_SOON = {"gmail", "linkedin", "linkedin-ads", "meta-social", "meta-ads", "threads", "google-ads", "google-drive",
+               "google-calendar", "youtube", "mailchimp", "microsoft-ads", "notion", "pinterest", "quickbooks", "tiktok",
+               "tiktok-ads", "x", "xero"}
 
 
 def sh(*a, cwd=None, check=True):
     return subprocess.run(a, cwd=cwd, check=check, capture_output=True, text=True)
 
 
+def connector(m):
+    intro = f"\nThis skill can also use a hosted PixelStaff `{m}` connector (MCP) for live data. "
+    status = f"Check a connector's status on [pixelstaff.ai]({SITE}) "
+    if m in COMING_SOON:
+        return f"{intro}It is **coming soon**, so there is no setup command yet. {status}before you rely on it.\n"
+    return (f"{intro}Connectors are **coming soon or in testing**, and Amazon Ads cannot be connected yet. {status}"
+            "before you rely on it. A connector that is in testing is added like this:\n\n"
+            f"```sh\nclaude mcp add --transport http pixelstaff-{m} https://mcp.pixelstaff.ai/{m}/mcp\n```\n\n"
+            "A hosted connector previews a change before it makes it. Ask your agent to check with you before it confirms.\n")
+
+
 def readme(s):
     slug, repo = s["slug"], f"pixelstaff-{s['slug']}"
-    mcp = "".join(
-        f"\nThis skill uses live data from the hosted PixelStaff `{m}` MCP. Add it once, then sign in on first use:\n\n"
-        f"```sh\nclaude mcp add --transport http pixelstaff-{m} https://mcp.pixelstaff.ai/{m}/mcp\n```\n\n"
-        "Every change it makes is previewed first and needs your yes.\n"
-        for m in s["requires_mcp"])
+    mcp = "".join(connector(m) for m in s["requires_mcp"])
     page = f"{SITE}/skills/{slug}/?utm_source=github&utm_medium=repo&utm_campaign={slug}"
     return f"""# {s['title']}
 
@@ -43,7 +54,7 @@ Then ask your agent for the job, for example: "{s['title']}".
 
 ```text
 Install the PixelStaff "{slug}" skill: clone https://github.com/{ORG}/{repo} into ~/.claude/skills/{slug}
-(skip if it is already there){' and add the hosted MCPs it lists in its README' if s['requires_mcp'] else ''}.
+(skip if it is already there).
 Then read its SKILL.md and run it for me. Ask me before any change that writes, sends or spends.
 ```
 
