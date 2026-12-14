@@ -15,7 +15,7 @@ curl -sL https://pixelstaff.ai/downloads/<slug>.zip -o s.zip && unzip -o s.zip &
 Or clone everything:
 
 ```sh
-git clone https://github.com/adscrafted/pixelstaff-skills
+git clone https://github.com/PixelStaff/pixelstaff-skills
 cp -r pixelstaff-skills/skills/* ~/.claude/skills/
 ```
 
