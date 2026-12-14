@@ -1,4 +1,4 @@
-"""Publish one public GitHub repo per free skill: adscrafted/pixelstaff-<slug>.
+"""Publish one public GitHub repo per free skill: PixelStaff/pixelstaff-<slug>.
 
 Usage: python3 scripts/split.py [slug ...]   (run from this repo; needs gh logged in)
 Source of truth is skills/ here; refresh it from the catalog first.
@@ -7,7 +7,7 @@ shortcut: free skills only; paid skills/teams link to their pixelstaff.ai page i
 import json, os, shutil, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ORG = "adscrafted"
+ORG = "PixelStaff"
 SITE = "https://pixelstaff.ai"
 
 
