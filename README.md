@@ -1,5 +1,8 @@
 # PixelStaff free skills
 
+PixelStaff offers free AI agent teams and skills for agentic marketing, for use in OpenBot, Claude Code, Codex and Cursor.
+Browse them all at [pixelstaff.ai/skills](https://pixelstaff.ai/skills/).
+
 Free agent skills for agentic marketing, from [PixelStaff](https://pixelstaff.ai). Each folder is a skill your
 agent reads: a `SKILL.md` plus any reference files. They work in Claude Code, Claude, Cursor, Codex and OpenBot.
 
@@ -19,19 +22,13 @@ git clone https://github.com/PixelStaff/pixelstaff-skills
 cp -r pixelstaff-skills/skills/* ~/.claude/skills/
 ```
 
-Some skills can also use a hosted PixelStaff connector (MCP) for live data. Connectors are **coming soon or in
-testing**, and Amazon Ads cannot be connected yet. Check a connector's status on
-[pixelstaff.ai](https://pixelstaff.ai) before you rely on it. A connector that is in testing is added like this:
-
-```sh
-claude mcp add --transport http pixelstaff-<mcp> https://mcp.pixelstaff.ai/<mcp>/mcp
-```
-
-A hosted connector previews a change before it makes it. Ask your agent to check with you before it confirms.
+Some skills can also use a hosted PixelStaff connector (MCP) for live data. **Hosted connectors are in testing and
+not on sale yet, so there is nothing to install: every skill here works without one.** Amazon Ads cannot be connected
+yet. Check [pixelstaff.ai](https://pixelstaff.ai) for a connector's status before you rely on it.
 
 ## Skills
 
-| Skill | What it does | Hosted MCP |
+| Skill | What it does | Hosted MCP (in testing, not on sale) |
 |---|---|---|
 | [Amazon bid and placement review](skills/amazon-bid-placement-review/SKILL.md) | Review bids, top-of-search and product page multipliers, budgets and bidding strategy for one campaign or keyword group. Five signals before any move. | retail-media |
 | [Amazon product research (go / no-go)](skills/amazon-product-research/SKILL.md) | Go/no-go on a new Amazon product: gates, demand, competition, break-even ACoS and target landed cost, review mining, and a sourcing-ready spec. | - |
