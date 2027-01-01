@@ -4,7 +4,7 @@ PixelStaff offers free AI agent teams and skills for agentic marketing, for use 
 Browse them all at [pixelstaff.ai/skills](https://pixelstaff.ai/skills/).
 
 Free agent skills for agentic marketing, from [PixelStaff](https://pixelstaff.ai). Each folder is a skill your
-agent reads: a `SKILL.md` plus any reference files. They work in Claude Code, Claude, Cursor, Codex and OpenBot.
+agent reads: a `SKILL.md` plus any reference files. Copy a folder into your agent's skills folder to use it.
 
 ## Install
 
