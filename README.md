@@ -1,6 +1,6 @@
 # PixelStaff free skills
 
-PixelStaff offers free AI agent teams and skills for agentic marketing, for use in OpenBot, Claude Code, Codex and Cursor.
+PixelStaff offers free AI agent teams and skills for agentic marketing, for use in your own AI agent.
 Browse them all at [pixelstaff.ai/skills](https://pixelstaff.ai/skills/).
 
 Free agent skills for agentic marketing, from [PixelStaff](https://pixelstaff.ai). Each folder is a skill your
@@ -22,13 +22,11 @@ git clone https://github.com/PixelStaff/pixelstaff-skills
 cp -r pixelstaff-skills/skills/* ~/.claude/skills/
 ```
 
-Some skills can also use a hosted PixelStaff connector (MCP) for live data. **Hosted connectors are in testing and
-not on sale yet, so there is nothing to install: every skill here works without one.** Amazon Ads cannot be connected
-yet. Check [pixelstaff.ai](https://pixelstaff.ai) for a connector's status before you rely on it.
+Some skills can also use a hosted PixelStaff connector (MCP) for live data. Hosted connectors are in testing or coming soon and are not on sale yet, so there is nothing to install. Most skills here work without one: give your agent the files you export or paste. Amazon Ads cannot be connected yet. Check [pixelstaff.ai](https://pixelstaff.ai) for a connector's status before you rely on it.
 
 ## Skills
 
-| Skill | What it does | Hosted MCP (in testing, not on sale) |
+| Skill | What it does | Hosted MCP (in testing or coming soon, not on sale) |
 |---|---|---|
 | [Amazon bid and placement review](skills/amazon-bid-placement-review/SKILL.md) | Review bids, top-of-search and product page multipliers, budgets and bidding strategy for one campaign or keyword group. Five signals before any move. | retail-media |
 | [Amazon product research (go / no-go)](skills/amazon-product-research/SKILL.md) | Go/no-go on a new Amazon product: gates, demand, competition, break-even ACoS and target landed cost, review mining, and a sourcing-ready spec. | - |
